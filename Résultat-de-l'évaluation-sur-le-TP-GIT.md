@@ -36,4 +36,4 @@ Pour rappel la création d'une branche doit contenir :
 - Partie Code : **7.5**/10
 - Bonus : **1.5**
 
-Total : **17.25**
+Total : **16.75**
